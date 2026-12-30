@@ -1,5 +1,11 @@
 # Biblia de Paz
 
+## 👉 [Abre Biblia de Paz ahora](https://brothertoms-lifeware.github.io/Biblia-de-Paz/)
+
+Gratis, sin cuenta, nada que instalar. Solo toca y lee.
+
+Prefer English? [Peace Bible](https://brothertoms-lifeware.github.io/Peace-Bible/) · Devocional diario: [Palabra de Ánimo](https://brothertoms-lifeware.github.io/Encouraging-word/)
+
 **Brother Tom's Lifeware** — *Software that helps you with life* (Juan 14:6).
 
 Una Biblia gratuita en español, hecha especialmente para personas que
